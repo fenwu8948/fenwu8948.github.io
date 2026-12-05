@@ -186,8 +186,8 @@
 <li><code>?id=1&#39; and 1=1 -- aaa</code> —— 页面正常，回显 <code>You are in...........</code></li>
 <li><code>?id=1&#39; and 1=2 -- aaa</code> —— 页面空白，什么都不输出</li>
 </ul>
-<p>&emsp;&emsp;<img src="/./images/ctf/sqlilabs/5.1.png" alt="?id&#x3D;1&#39; and 1&#x3D;1 -- aaa"></p>
-<p>&emsp;&emsp;<img src="/./images/ctf/sqlilabs/5.1.png" alt="?id&#x3D;1&#39; and 1&#x3D;2 -- aaa"></p>
+<p>&emsp;&emsp;<img src="/./images/ctf/sqlilabs/5.2.png" alt="?id&#x3D;1&#39; and 1&#x3D;1 -- aaa"></p>
+<p>&emsp;&emsp;<img src="/./images/ctf/sqlilabs/5.3.png" alt="?id&#x3D;1&#39; and 1&#x3D;2 -- aaa"></p>
 <p>&emsp;&emsp;<strong>一真一假、一有一无，这说明两件事：第一，后端是用单引号闭合的字符型；第二，我们的 SQL payload 被真的执行了。</strong></p>
 <ul>
 <li>注：<code>1=2</code> 那种情况页面是<strong>纯空白</strong>而不是报错，原因是 <code>and 1=2</code> 只是让条件不成立，并不是语法错误，后端源码的<code>mysql_error()</code> 返回空。很多人会以为”页面崩了”，其实只是”查询没结果”。</li>
