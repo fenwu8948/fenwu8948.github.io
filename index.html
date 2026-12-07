@@ -142,6 +142,88 @@
     
     
     <article
+  id="post-sqli-labs靶场-Less8-14"
+  class="article article-type-post"
+  itemscope
+  itemprop="blogPost"
+  data-scroll-reveal
+>
+  <div class="article-inner">
+    
+    <header class="article-header">
+       
+<h2 itemprop="name">
+  <a class="article-title" href="/2026/12/06/sqli-labs%E9%9D%B6%E5%9C%BA-Less8-14/"
+    >sqli-labs靶场 Less 8-14</a> 
+</h2>
+ 
+
+      
+    </header>
+    
+
+    
+    <div class="article-meta">
+      <a href="/2026/12/06/sqli-labs%E9%9D%B6%E5%9C%BA-Less8-14/" class="article-date">
+  <time datetime="2026-12-06T12:00:00.000Z" itemprop="datePublished">2026-12-06</time>
+</a>
+      
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%E9%9D%B6%E5%9C%BA/">靶场</a>
+  </div>
+
+      
+        
+      
+    </div>
+    
+
+    
+
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+      
+
+
+      
+        <h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>&emsp;&emsp;上一篇讲了 Less 5-7：页面不显示数据了，我们学会了用布尔盲注一位一位”问”出数据，还顺手用 <code>into outfile</code> 往服务器写了文件。这一篇继续往下走，Less 8-14 可以分成两组：</p>
+<ul>
+<li><strong>Less 8-10：</strong> 还是 URL 里的 <code>id</code> 参数注入，但页面越来越”沉默”。Less 8 连报错都不打印了；Less 9、10 干脆真假都一个页面，逼我们用上最笨也最万能的时间盲注。<br>&emsp;</li>
+<li><strong>Less 11-14：</strong> 场景从地址栏搬到了登录表单，注入点从 <code>id</code> 变成了 <code>uname</code>，提交方式从 GET 变成了 POST，闭合符号也在变化。</li>
+</ul>
+        
+        <a class="article-more-link" href="/2026/12/06/sqli-labs%E9%9D%B6%E5%9C%BA-Less8-14/">显示更多...</a>
+        
+      
+
+      <!-- reward -->
+      
+    </div>
+    
+
+    <!-- copyright -->
+    
+
+    <footer class="article-footer">
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/sql/" rel="tag">sql</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/sqlilabs/" rel="tag">sqlilabs</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E9%9D%B6%E5%9C%BA/" rel="tag">靶场</a></li></ul>
+
+    </footer>
+  </div>
+
+  
+
+  
+
+  <!-- [2026-03] 评论系统已从 Gitalk/Twikoo 迁移至 giscus，详见 doc/audit-report.md #1 #9 -->
+
+  
+</article>
+
+    
+    <article
   id="post-sqli-labs靶场-Less5-7"
   class="article article-type-post"
   itemscope
