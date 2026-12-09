@@ -142,6 +142,88 @@
     
     
     <article
+  id="post-sqli-labs靶场-Less15-17"
+  class="article article-type-post"
+  itemscope
+  itemprop="blogPost"
+  data-scroll-reveal
+>
+  <div class="article-inner">
+    
+    <header class="article-header">
+       
+<h2 itemprop="name">
+  <a class="article-title" href="/2026/12/07/sqli-labs%E9%9D%B6%E5%9C%BA-Less15-17/"
+    >sqli-labs靶场 Less 15-17</a> 
+</h2>
+ 
+
+      
+    </header>
+    
+
+    
+    <div class="article-meta">
+      <a href="/2026/12/07/sqli-labs%E9%9D%B6%E5%9C%BA-Less15-17/" class="article-date">
+  <time datetime="2026-12-07T09:00:00.000Z" itemprop="datePublished">2026-12-07</time>
+</a>
+      
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%E9%9D%B6%E5%9C%BA/">靶场</a>
+  </div>
+
+      
+        
+      
+    </div>
+    
+
+    
+
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+      
+
+
+      
+        <h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>&emsp;&emsp;上一篇讲了 Less 8-14：布尔盲注、时间盲注轮番上阵，Less 11 开始场景搬到登录表单，POST 注入的几种闭合符号也全过了一遍。这一篇继续往下走，Less 15-17 同样都在登录表单上做文章，但考察的东西不太一样：</p>
+<ul>
+<li><strong>Less 15、16：</strong> 后端把报错和回显全堵死了，登录成功失败各一张图，逼你在 POST 场景下布尔盲注，闭合符号再变一变。</li>
+<li><strong>Less 17：</strong> 情况突变——它不再是登录查询，而是一个<strong>修改密码</strong>的 <code>UPDATE</code> 语句，而且用户名参数被做了严格过滤，注入点只剩密码框。这一关是报错注入的专属练习场。</li>
+</ul>
+        
+        <a class="article-more-link" href="/2026/12/07/sqli-labs%E9%9D%B6%E5%9C%BA-Less15-17/">显示更多...</a>
+        
+      
+
+      <!-- reward -->
+      
+    </div>
+    
+
+    <!-- copyright -->
+    
+
+    <footer class="article-footer">
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/sql/" rel="tag">sql</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/sqlilabs/" rel="tag">sqlilabs</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E9%9D%B6%E5%9C%BA/" rel="tag">靶场</a></li></ul>
+
+    </footer>
+  </div>
+
+  
+
+  
+
+  <!-- [2026-03] 评论系统已从 Gitalk/Twikoo 迁移至 giscus，详见 doc/audit-report.md #1 #9 -->
+
+  
+</article>
+
+    
+    <article
   id="post-sqli-labs靶场-Less8-14"
   class="article article-type-post"
   itemscope
